@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/ccece357-ffbe-4799-b7b1-812505ca2c2a
+
 # Priscilla Theme for Omarchy
 
 ![Priscilla Theme Preview](preview.png)
