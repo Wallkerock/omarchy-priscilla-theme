@@ -17,14 +17,14 @@ hl.config({
   group = {
     col = {
       border_active = {
-        colors = { "rgba(e75a50ee)", "rgba(1a2224aa)", "rgba(1a2224aa)", "rgba(e75a50ee)" },
+        colors = { "rgba(cfbfffee)", "rgba(1a2224aa)", "rgba(ffa3f0ee)", "rgba(1a2224aa)", "rgba(cfbfffee)" },
         angle = 90,
       },
       border_inactive = "rgb(1a2224)",
     },
     groupbar = {
       col = {
-        active = "rgba(e75a5088)",
+        active = "rgba(cfbfff88)",
         inactive = "rgba(1a2224aa)",
       },
       text_color = "rgb(efebdc)",
@@ -47,24 +47,9 @@ hl.config({
       sharp = false,               -- Ak je true, vytvorí ostrý retro tieň bez prechodu
     },
 
-    -- -- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
+    -- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
     -- dim_inactive = true,
-    -- dim_strength = 0.15,
-
-    blur = {
-      enabled = true,
-      size= 15,
-      passes = 3,
-      ignore_opacity = true,
-      new_optimizations = true,
-      xray = false,
-      noise = 0.30,
-      contrast = 1.0,
-      brightness = 1.0,
-      vibrancy = 0.2,
-      vibrancy_darkness = 0.9,
-      popups = true,
-    },
+    -- dim_strength = 0.50,
   },
 })
 
@@ -94,63 +79,13 @@ hl.config({
 
 ---------------------------------------------------------------------------------
 
+-- Smooth animation with FADE effect
 -- hl.curve("smooth", { type = "bezier", points = { {0.33, 1.0}, {0.68, 1.0} } })
 -- hl.animation({ leaf = "workspaces", enabled = true, speed = 4, bezier = "smooth", style = "slidefade 20%" })
 -- hl.animation({ leaf = "windows", enabled = true, speed = 3, bezier = "smooth", style = "popin 80%" })
 
 ---------------------------------------------------------------------------------
 
--- hl.curve("smoothFlow", { type = "bezier", points = { { 0.25, 0.46 }, { 0.45, 0.94 } } })
--- hl.curve("liquidSnap", { type = "bezier", points = { { 0.68, -0.55 }, { 0.265, 1.55 } } })
--- hl.curve("appleSilk", { type = "bezier", points = { { 0.34, 1.56 }, { 0.64, 1 } } })
--- hl.curve("elasticPop", { type = "bezier", points = { { 0.175, 0.885 }, { 0.32, 1.275 } } })
---
--- hl.animation({
--- 	leaf = "windows",
--- 	enabled = true,
--- 	speed = 2.0,
--- 	bezier = "smoothFlow",
--- 	style = "slide",
--- })
--- hl.animation({
--- 	leaf = "windowsOut",
--- 	enabled = true,
--- 	speed = 2.0,
--- 	bezier = "smoothFlow",
--- 	style = "popin 80%",
--- })
--- hl.animation({
--- 	leaf = "windowsIn",
--- 	enabled = true,
--- 	speed = 2.0,
--- 	bezier = "smoothFlow",
--- 	style = "slide",
--- })
--- hl.animation({
--- 	leaf = "border",
--- 	enabled = true,
--- 	speed = 2.5,
--- 	bezier = "smoothFlow",
--- })
--- hl.animation({
--- 	leaf = "workspaces",
--- 	enabled = true,
--- 	speed = 2.2,
--- 	bezier = "smoothFlow",
--- 	style = "slide",
--- })
--- hl.animation({
--- 	leaf = "fade",
--- 	enabled = true,
--- 	speed = 1.5,
--- 	bezier = "smoothFlow",
--- })
--- hl.animation({
--- 	leaf = "layers",
--- 	enabled = true,
--- 	speed = 2,
--- 	bezier = "elasticPop",
--- })
 
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#layout
 -- hl.config({
