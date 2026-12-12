@@ -1,6 +1,8 @@
 # Priscilla Theme for Omarchy
 
 ![Priscilla Theme Preview](preview.png)
+![Priscilla Menu Preview](preview-menu.png)
+![Priscilla Calendar Preview](preview-calendar.png)
 
 ## Installation
 
