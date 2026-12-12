@@ -47,24 +47,9 @@ hl.config({
       sharp = false,               -- Ak je true, vytvorí ostrý retro tieň bez prechodu
     },
 
-    -- -- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
+    -- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
     -- dim_inactive = true,
-    -- dim_strength = 0.15,
-
-    -- blur = {
-    --   enabled = true,
-    --   size= 15,
-    --   passes = 3,
-    --   ignore_opacity = true,
-    --   new_optimizations = true,
-    --   xray = false,
-    --   noise = 0.30,
-    --   contrast = 1.0,
-    --   brightness = 1.0,
-    --   vibrancy = 0.2,
-    --   vibrancy_darkness = 0.9,
-    --   popups = true,
-    -- },
+    -- dim_strength = 0.50,
   },
 })
 
