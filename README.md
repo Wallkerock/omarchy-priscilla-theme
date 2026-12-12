@@ -3,7 +3,6 @@
 ![Priscilla Theme Preview](preview.png)
 ![Priscilla Menu Preview](preview-menu.png)
 ![Priscilla Calendar Preview](preview-calendar.png)
-![Priscilla Screenrecord Preview](screenrecording.mp4)
 
 ## Installation
 
