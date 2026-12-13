@@ -40,13 +40,13 @@ pressed-fill-alpha = 0.24
 selection-color = "#E75A50"
 selection-fill-alpha = 0.34
 
-[spacing]
-scale = 1.0
-scale-with-font = true
-xs = 2
-md = 4
-control-padding-y = 5
-panel-padding = 10
+# [spacing]
+# scale = 1.0
+# scale-with-font = true
+# xs = 2
+# md = 4
+# control-padding-y = 5
+# panel-padding = 10
 
 [font]
 base-size = 12

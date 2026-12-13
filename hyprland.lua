@@ -10,8 +10,8 @@ hl.config({
       },
       inactive_border = "rgba(1a2224aa)",
     },
-    gaps_in = 8,
-    gaps_out = 16,
+    gaps_in = 6,
+    gaps_out = 12,
     border_size = 2,
   },
   group = {
@@ -37,12 +37,12 @@ hl.config({
 
     shadow = {
       enabled = true,
-      render_power = 3,
-      range = 2,
+      render_power = 4,
+      range = 6,
       color = "rgba(00000070)",
       color_inactive = "rgba(00000050)",
       -- Ďalšie moderné parametre (odkomentujte, ak chcete použiť)
-      offset = {6,6},              -- Posun tieňa v osi X a Y [0, 0]
+      offset = {0,0},              -- Posun tieňa v osi X a Y [0, 0]
       -- scale = 1.0,                 -- Mierka tieňa [0.0 - 1.0]
       sharp = false,               -- Ak je true, vytvorí ostrý retro tieň bez prechodu
     },
@@ -52,66 +52,3 @@ hl.config({
     -- dim_strength = 0.50,
   },
 })
-
--- -- Default animations, see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Animations/
--- hl.curve("smoothFlow", { type = "bezier", points = { { 0.25, 0.46 }, { 0.45, 0.94 } } })
--- hl.curve("easeOutQuint", { type = "bezier", points = { { 0.23, 1 }, { 0.32, 1 } } })
--- hl.curve("easeInOutCubic", { type = "bezier", points = { { 0.65, 0.05 }, { 0.36, 1 } } })
--- hl.curve("linear", { type = "bezier", points = { { 0, 0 }, { 1, 1 } } })
--- hl.curve("almostLinear", { type = "bezier", points = { { 0.5, 0.5 }, { 0.75, 1.0 } } })
--- hl.curve("quick", { type = "bezier", points = { { 0.15, 0 }, { 0.1, 1 } } })
---
--- hl.animation({ leaf = "global", enabled = true, speed = 10, bezier = "default" })
--- hl.animation({ leaf = "border", enabled = true, speed = 5.39, bezier = "easeOutQuint" })
--- hl.animation({ leaf = "windows", enabled = true, speed = 3.79, bezier = "easeOutQuint" })
--- hl.animation({ leaf = "windowsIn", enabled = true, speed = 4.1, bezier = "easeOutQuint", style = "popin 87%" })
--- hl.animation({ leaf = "windowsOut", enabled = true, speed = 1.49, bezier = "linear", style = "popin 87%" })
--- hl.animation({ leaf = "fadeIn", enabled = true, speed = 1.73, bezier = "almostLinear" })
--- hl.animation({ leaf = "fadeOut", enabled = true, speed = 1.46, bezier = "almostLinear" })
--- hl.animation({ leaf = "fade", enabled = true, speed = 3.03, bezier = "quick" })
--- hl.animation({ leaf = "fadeSwitch", enabled = false })
--- hl.animation({ leaf = "layers", enabled = true, speed = 3.81, bezier = "easeOutQuint" })
--- hl.animation({ leaf = "layersIn", enabled = true, speed = 4, bezier = "easeOutQuint", style = "fade" })
--- hl.animation({ leaf = "layersOut", enabled = true, speed = 1.5, bezier = "linear", style = "fade" })
--- hl.animation({ leaf = "fadeLayersIn", enabled = true, speed = 1.79, bezier = "almostLinear" })
--- hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 1.39, bezier = "almostLinear" })
--- hl.animation({ leaf = "workspaces", enabled = true, speed = 2.2, bezier = "smoothFlow", style = "slide" })
-
----------------------------------------------------------------------------------
-
--- Smooth animation with FADE effect
--- hl.curve("smooth", { type = "bezier", points = { {0.33, 1.0}, {0.68, 1.0} } })
--- hl.animation({ leaf = "workspaces", enabled = true, speed = 4, bezier = "smooth", style = "slidefade 20%" })
--- hl.animation({ leaf = "windows", enabled = true, speed = 3, bezier = "smooth", style = "popin 80%" })
-
----------------------------------------------------------------------------------
-
-
--- https://wiki.hypr.land/Configuring/Basics/Variables/#layout
--- hl.config({
---   layout = {
---     -- Avoid overly wide single-window layouts on wide screens.
---     single_window_aspect_ratio = { 1, 1 },
---   },
--- })
-
--- https://wiki.hypr.land/Configuring/Layouts/Scrolling-Layout/
--- hl.config({
---   scrolling = {
---     -- See only one column per screen instead of two.
---     column_width = 0.97,
---   },
--- })
-
--- hl.config({
---   misc = {
---     vrr = 1, -- 1 = zapnuté stále, 2 = zapnuté iba vo fullscreen aplikáciách (odporúčané)
---   },
--- })
---
--- hl.config({
---   render = {
---     -- Vypne agresívne plánovanie snímkov, ktoré zhadzuje full-screen mpv
---     new_render_scheduling = false,
---   },
--- })
