@@ -1,7 +1,9 @@
 [bar]
 background = "#01090c"
 background-alpha = 1.0
-text = "#d7cfef"
+text = "#cfbfff"
+# text = "#d7cfef"
+# text = "#9389b0"
 active = "#E75A50"
 scale-with-font = true
 size-horizontal = 26
@@ -95,7 +97,8 @@ selected-border-width = 0
 [menu]
 background = "#01090C"
 background-alpha = 0.96
-text = "#9186b2"
+# text = "#d7cfef"
+text = "#9389b0"
 border = "hyprland.active-border-gradient"
 border-alpha = 1.0
 border-width = 2
@@ -103,7 +106,8 @@ scrim = "#01090C"
 scrim-alpha = 0.8
 selected-background = "#cfbfff"
 selected-background-alpha = 0.2
-selected-text = "#dca670"
+# selected-text = "#dca670"
+selected-text = "#ffa3f0"
 selected-border = "#cfbfff"
 selected-border-alpha = 0.0
 selected-border-width = 0
