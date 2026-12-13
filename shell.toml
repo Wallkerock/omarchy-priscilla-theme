@@ -8,7 +8,8 @@ size-horizontal = 26
 size-vertical = 28
 
 [hyprland]
-active-border = "rgba(cfbfffee) rgba(1a2224aa) rgba(ffa3f0ee) rgba(1a2224aa) rgba(cfbfffee) 90deg"
+active-border-gradient = "rgba(cfbfffee) rgba(1a2224aa) rgba(ffa3f0ee) rgba(1a2224aa) rgba(cfbfffee) 90deg"
+active-border = "#cfbfff"
 active-border-foreground = "#cfbfff"
 
 [controls]
@@ -54,7 +55,7 @@ icon-large = 18
 background = "#01090c"
 background-alpha = 0.96
 text = "#d7cfef"
-border = "hyprland.active-border"
+border = "hyprland.active-border-gradient"
 border-alpha = 1.0
 border-width = 2
 
@@ -79,7 +80,7 @@ countdown = "#E75A50"
 background = "#01090c"
 background-alpha = 0.96
 text = "#929292"
-border = "hyprland.active-border"
+border = "hyprland.active-border-gradient"
 border-alpha = 1.0
 border-width = 2
 scrim = "#01090c"
@@ -95,7 +96,7 @@ selected-border-width = 0
 background = "#01090C"
 background-alpha = 0.96
 text = "#9186b2"
-border = "hyprland.active-border"
+border = "hyprland.active-border-gradient"
 border-alpha = 1.0
 border-width = 2
 scrim = "#01090C"
@@ -112,7 +113,7 @@ background = "#01090c"
 background-alpha = 0.96
 text = "#EFEBDC"
 text-error = "#F44336"
-border = "hyprland.active-border"
+border = "hyprland.active-border-gradient"
 border-error = "#F44336"
 border-alpha = 1.0
 border-width = 2
