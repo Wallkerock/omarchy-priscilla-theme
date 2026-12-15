@@ -41,10 +41,9 @@ hl.config({
       range = 6,
       color = "rgba(00000070)",
       color_inactive = "rgba(00000050)",
-      -- Ďalšie moderné parametre (odkomentujte, ak chcete použiť)
-      offset = {0,0},              -- Posun tieňa v osi X a Y [0, 0]
-      -- scale = 1.0,                 -- Mierka tieňa [0.0 - 1.0]
-      sharp = false,               -- Ak je true, vytvorí ostrý retro tieň bez prechodu
+      offset = {0,0},
+      -- scale = 1.0,
+      sharp = false,
     },
 
     -- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
